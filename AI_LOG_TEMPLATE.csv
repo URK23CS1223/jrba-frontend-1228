@@ -1,0 +1,13 @@
+S.No,Task,AI tool,Prompt I typed (copy exactly),What the AI gave (1–2 lines),How I checked it,Correct? (Yes / Partly / No)
+1,Task 1,ChatGPT,"Explain how to make a mobile-first product grid with CSS Grid showing 1 column below 600px, 2 columns from 600px and 4 columns from 1024px.","Suggested responsive CSS Grid breakpoints.","Test at 360px, 768px and 1280px in Chrome DevTools.","Complete after testing"
+2,Task 1,ChatGPT,"Review this HTML structure for semantic HTML and tell me whether I have one h1 and the required header nav main section article and footer elements.","Suggested semantic structure and heading checks.","Inspect the page structure and validate the HTML.","Complete after testing"
+3,Task 2,ChatGPT,"Explain step by step how to load data/products.json using fetch and async/await in plain JavaScript and show an error message if loading fails.","Explained fetch, response checks, JSON parsing and error handling.","Run using Live Server and temporarily rename the JSON file to test the error state.","Complete after testing"
+4,Task 2,ChatGPT,"Suggest edge cases to test a case-insensitive product search combined with category filtering.","Suggested empty search, no matches, mixed case and combined filter tests.","Try millet, MILLET, paneer and Snacks plus MILLET in the browser.","Complete after testing"
+5,Task 3,ChatGPT,"Review my product page for accessibility issues: labels, alt text, keyboard focus, aria-pressed and aria-live. Explain fixes simply.","Suggested accessibility checks and improvements.","Use keyboard-only navigation and run Lighthouse Accessibility on mobile.","Complete after testing"
+6,Task 4,ChatGPT,"Explain why using item.id = product.id inside Array.find is wrong and show the smallest safe correction.","Explained assignment versus strict equality comparison.","Add multiple different products and verify each product remains distinct in the cart.","Complete after testing"
+7,Task 4,ChatGPT,"Review this cart code for bugs in quantity increment, splice, total calculation and cart item count. Do not rewrite unrelated functions.","Identified common cart logic errors and suggested targeted fixes.","Run the three required cart verification cases in the browser Console.","Complete after testing"
+
+Reflection (edit after you have tested your work):
+AI helped me most with: [Your honest answer]
+One weak or incorrect AI suggestion I caught: [Describe what actually happened, or state that you did not encounter one.]
+Next time I will: [Your honest improvement]

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shop fresh millets, cold-pressed oils, spices and healthy snacks at Thendral Organics.">
+  <title>Thendral Organics – Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/cart.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Thendral Organics home">Thendral <span>Organics</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="cart-summary" aria-live="polite">Cart: <strong id="cart-count">0</strong> items | <strong id="cart-total">₹0.00</strong></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Good food. Good living.</p>
+        <h1>Bring home goodness, naturally.</h1>
+        <p>Fresh millets and cold-pressed oils from local farms.</p>
+        <a class="primary-link" href="#products">Shop now</a>
+      </div>
+    </section>
+
+    <section class="products-section" id="products" aria-labelledby="products-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Our collection</p>
+        <h2 id="products-heading">Shop organic essentials</h2>
+        <p>Simple, wholesome ingredients for everyday cooking.</p>
+      </div>
+
+      <div class="catalog-controls">
+        <label for="search-input">Search products</label>
+        <input id="search-input" type="search" placeholder="Try “millet” or “oil”" autocomplete="off">
+        <div id="filter-buttons" class="filter-buttons" aria-label="Filter products by category">
+          <button type="button" data-category="All" aria-pressed="true">All</button>
+          <button type="button" data-category="Millets" aria-pressed="false">Millets</button>
+          <button type="button" data-category="Oils" aria-pressed="false">Oils</button>
+          <button type="button" data-category="Spices" aria-pressed="false">Spices</button>
+          <button type="button" data-category="Snacks" aria-pressed="false">Snacks</button>
+        </div>
+      </div>
+
+      <p id="status" class="status" role="status">Loading products…</p>
+      <p id="result-count" class="result-count" aria-live="polite">Showing 0 of 10 products</p>
+      <div id="product-grid" class="product-grid" aria-label="Products"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div>
+        <p class="eyebrow">Our promise</p>
+        <h2>Thoughtful food for everyday wellness.</h2>
+      </div>
+      <p>Thendral Organics celebrates familiar ingredients, local goodness and simple food choices. Browse our collection and choose what feels right for your home.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div>
+      <strong>Thendral Organics</strong>
+      <p>12, Gandhipuram, Coimbatore – 641012</p>
+      <p>WhatsApp: <a href="https://wa.me/919876543210">98765 43210</a></p>
+    </div>
+    <p>© 2026 Thendral Organics</p>
+  </footer>
+</body>
+</html>
